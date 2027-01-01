@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/parroticons.svg" width="104" height="104" alt="">
+  <img src="logo.png" width="104" height="104" alt="Logotipo de ParrotIcons">
 </p>
 
 <h1 align="center">ParrotIcons</h1>
