@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">ParrotIcons</title>
+  <path fill="#103d49" d="M30 64h45l-10 38-44 20 19-31z"/>
+  <path fill="#168b99" d="M37 49h54v19c0 27-23 43-60 43l15-27z"/>
+  <path fill="#35c89b" d="M25 85V49a37 37 0 0 1 74 0v2H84c0 24-17 45-50 45H15z"/>
+  <path fill="#91e890" d="M25 51a38 38 0 0 1 73-13H67C48 38 36 42 25 51z"/>
+  <path fill="#fff5d9" d="M89 27H75a21 21 0 1 0 0 42h9l16-16V39z"/>
+  <path fill="#173e48" d="M84 52h21c0 14-10 25-26 25z"/>
+  <path fill="#ffb733" d="M85 27c23 0 34 14 34 36-9-7-19-10-34-10z"/>
+  <path fill="#f27b3c" d="M85 44c14 0 27 6 34 19-9-7-19-10-34-10z"/>
+  <circle cx="72" cy="45" r="7.5" fill="#103d49"/>
+  <circle cx="74" cy="43" r="2.3" fill="white"/>
+  <path fill="#087e81" d="M12 99 37 64c8-11 22-11 31 0L48 91c-7 9-20 12-36 8z"/>
+  <path fill="#49dbb6" d="m12 99 25-35c7-10 20-11 29-3L45 86c-9 10-20 13-33 13z"/>
+</svg>
