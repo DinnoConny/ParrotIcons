@@ -1,0 +1,10 @@
+.env*
+*.env
+*.env.*
+*.hi
+*.o
+*.exe
+/extension/
+*.zip
+/dist-newstyle/
+/docs/catalogo.html
